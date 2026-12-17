@@ -6,7 +6,7 @@ part 'app_database.g.dart';
 
 enum CardStage { newCard, waitingFirstReview, regular }
 
-enum ReviewButton { again, hard, good, easy }
+
 
 class Languages extends Table {
   IntColumn get id => integer().autoIncrement()();
